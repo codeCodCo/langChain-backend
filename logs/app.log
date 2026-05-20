@@ -1,0 +1,13 @@
+[2026-05-16 11:40:47,464] [INFO] [uvicorn.error:328] - Will watch for changes in these directories: ['/Users/lidawei/Desktop/离职文件/backend/src']
+[2026-05-16 11:53:43,260] [INFO] [src.core.db.minio_client:88] - MinIO 客户端初始化完成
+[2026-05-16 13:34:03,395] [INFO] [src.core.db.minio_client:88] - MinIO 客户端初始化完成
+[2026-05-16 13:34:05,970] [INFO] [src.api.middleware.exception_handler:197] - 全局异常处理器注册完成
+[2026-05-16 13:34:05,970] [INFO] [src.api.main:81] - 应用创建完成
+[2026-05-16 13:34:07,392] [INFO] [src.core.db.minio_client:88] - MinIO 客户端初始化完成
+[2026-05-16 13:34:07,998] [INFO] [src.api.middleware.exception_handler:197] - 全局异常处理器注册完成
+[2026-05-16 13:34:07,998] [INFO] [src.api.main:81] - 应用创建完成
+[2026-05-16 13:34:07,998] [INFO] [src.api.main:27] - 应用启动中...
+[2026-05-16 13:34:07,998] [INFO] [src.api.main:28] - 环境: development
+[2026-05-16 13:34:07,998] [INFO] [src.api.main:29] - 监听地址: 127.0.0.1:8001
+[2026-05-16 13:34:07,998] [INFO] [src.api.main:30] - API 文档: http://127.0.0.1:8001/docs
+[2026-05-16 13:34:07,998] [INFO] [src.api.main:31] - 日志等级: debug
